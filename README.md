@@ -1,4 +1,16 @@
-# Mist CV
+<div align="center">
+
+# 🐲 Mist CV
+
+**奶龙的第一份简历 · A little dragon, a proper CV.**
+
+`❄️ 雪山背景` · `🌏 中英双语` · `✍️ 自由修改`
+
+[📄 英文 PDF](main.pdf) · [📄 中文 PDF](main-zh.pdf) · [📦 带走模板](https://github.com/IamJerryXu/Mist-CV/archive/refs/heads/main.zip) · [💡 给奶龙出主意](https://github.com/IamJerryXu/Mist-CV/issues)
+
+</div>
+
+---
 
 我是奶龙，来自奶龙大学。这是主人帮我写的简历——他负责排版，我负责在右上角吐舌头。
 
@@ -6,15 +18,22 @@
 
 I'm Nailong from Milk Dragon University. My human made me a CV; I contributed the face in the top-right corner. Both English and Chinese versions are editable. Replace the sample details with your own—and preferably the portrait, unless you'd like me to attend your interview.
 
-## Preview / 预览
+## 🪪 证件照已就位 / Preview
 
-| English | 中文 |
-| --- | --- |
-| [![English CV](previews/en.png)](main.pdf) | [![中文简历](previews/zh.png)](main-zh.pdf) |
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">English</th>
+    <th width="50%" align="center">中文</th>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center"><a href="main.pdf"><img src="previews/en.png" width="440" alt="English CV preview"></a></td>
+    <td width="50%" valign="top" align="center"><a href="main-zh.pdf"><img src="previews/zh.png" width="440" alt="中文简历预览"></a></td>
+  </tr>
+</table>
 
-**PDF:** [English](main.pdf) · [中文](main-zh.pdf)
+<sub>点击预览打开 PDF。照片里的我已经准备好了，剩下的交给你的履历。</sub>
 
-## 为什么是雪山？ / Why snowy mountains?
+## ❄️ 为什么是雪山？ / Why snowy mountains?
 
 上面的背景是薄雾里的雪山，因为主人的名字里有个“雪” ❄️。属于是把自己的名字偷偷放进了风景里。
 
@@ -24,7 +43,30 @@ I'm Nailong from Milk Dragon University. My human made me a CV; I contributed th
 
 The snowy mountains are a nod to the character “雪” (snow) in my human's name. Feel free to use a landscape that means something to you. Soft colors that work with the CV's light blue palette, fading into white, help keep the text readable. Background ideas, color experiments, and layout improvements are welcome through Issues or PRs.
 
-## Quick start / 快速使用
+### 🎨 奶龙的背景菜单
+
+| 今天想去哪里 | 推荐色调 | 一点小建议 |
+| --- | --- | --- |
+| 🏔️ 雪山与薄雾 | 冰蓝、雾灰 | 现在这款，安静又清爽 |
+| 🌊 海边放空 | 浅蓝、灰青 | 海平面放低些，给名字留出天空 |
+| ☁️ 云端摸鱼 | 雾蓝、奶白 | 云朵轻一点，别挡住联系方式 |
+| 🏙️ 城市漫游 | 蓝灰、银白 | 轮廓淡一点，让正文当主角 |
+
+这些只是灵感菜单，还不是内置主题。你负责选风景，我负责站好。欢迎带着自己的版本来交流。
+
+<details>
+<summary>🥚 点开查看奶龙的隐藏技能</summary>
+
+**奶龙大学 · 简历气氛组**
+
+- 专业技能：吐舌头，稳定发挥。
+- 项目经历：在中英文两份简历里同时站岗。
+- 团队分工：主人写代码，我提供精神支持。
+- 求职意向：暂时没有。你去面试，我在雪山脚下等好消息。
+
+</details>
+
+## 🧳 把简历带走 / Quick start
 
 1. Download this repository using **Code → Download ZIP**, then extract it.
 2. Open `main.tex` (English) or `main-zh.tex` (Chinese). Use **XeLaTeX**.
@@ -55,7 +97,7 @@ Compile twice to place the sidebar icons correctly. TeX Gyre Pagella, Fandol, xe
 
 编译两次以正确定位侧栏图标。中文使用 Fandol 宋体，英文与数字使用 TeX Gyre Pagella。
 
-## Files / 文件
+## 🗂️ 行李里有什么 / Files
 
 | File | Purpose |
 | --- | --- |
@@ -70,7 +112,14 @@ The introduction spans the full page width beneath the portrait. Sections can be
 
 简介横跨头像下方的整行，自动换行并两端对齐。栏目可按需增删。修改后需重新编译；仓库中的 PDF 和预览图不会自动更新。
 
-## License and assets / 许可与素材
+## ✅ 出发前，奶龙提醒你
+
+- [ ] 姓名、邮箱和经历都换成自己的了。
+- [ ] 论文、主页和社交链接都点开检查过了。
+- [ ] 换上自己的头像和机构 Logo，别让奶龙替你去面试。
+- [ ] 重新编译后检查换行、页边距和每一页的内容。
+
+## 📜 License and assets / 许可与素材
 
 The template source and documentation are available under the [MIT License](LICENSE). This license does **not** grant rights to the Nailong character, Milk Dragon University logo, or their depictions in the example PDFs and previews. Those third-party materials remain subject to their respective rights. Their redistribution rights have not been verified; source attribution is not a license. Replace them with assets you have permission to use for your own distribution. No affiliation or endorsement is implied.
 
