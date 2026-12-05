@@ -1,0 +1,18 @@
+{
+  "intro": [
+    "I'm Nailong. My owner put together my CV in English and Chinese. All I had to do was look employable."
+  ],
+  "background": [
+    "The mountains are a nod to the “snow” in my owner's name. Use any background you like; pale blues fading to white work well. Ideas and PRs are welcome."
+  ],
+  "usage": [
+    "Download the ZIP, open main.tex or main-zh.tex locally or in Overleaf, and compile twice with XeLaTeX. Replace the sample details, links, portrait, and logo.",
+    "Images are in assets/: portrait.png, university-logo.png, and mountains.png. Recompile after editing."
+  ],
+  "portrait": [
+    "Ask GPT or Gemini to remove your photo's background and save it as a transparent PNG, then replace assets/portrait.png. I left my background at home. You can too."
+  ],
+  "license": [
+    "Code and docs: MIT. Third-party character and logo artwork are excluded; see asset sources."
+  ]
+}

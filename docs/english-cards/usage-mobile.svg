@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="354" viewBox="0 0 440 354" role="img" aria-labelledby="title">
+<title id="title">Download the ZIP, open main.tex or main-zh.tex locally or in Overleaf, and compile twice with XeLaTeX. Replace the sample details, links, portrait, and logo. Images are in assets/: portrait.png, university-logo.png, and mountains.png. Recompile after editing.</title>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="0.8" y2="1">
+    <stop stop-color="#f2f8ff"/><stop offset="1" stop-color="#eaf3fc"/>
+  </linearGradient>
+</defs>
+<path d="M78 16 H414 Q432 16 432 34 V324 Q432 342 414 342 H28 Q10 342 10 324 V78 Q10 64 24 61 C48 56 60 41 60 29 Q60 16 78 16Z" transform="translate(0 3)" fill="#aac5dd" opacity=".15"/>
+<path d="M78 16 H414 Q432 16 432 34 V324 Q432 342 414 342 H28 Q10 342 10 324 V78 Q10 64 24 61 C48 56 60 41 60 29 Q60 16 78 16Z" fill="url(#paper)" stroke="#d9e8f6" stroke-width="1"/>
+<path d="M60 21C60 43 47 56 24 61Q10 64 10 78" fill="none" stroke="#6b9cc6" stroke-width="2.8" stroke-linecap="round"/>
+<g transform="translate(27 29)" fill="none" stroke="#487fb3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-10-15H5l9 9v20H-10Z"/><path d="M5-15v9h9M-4 0h12M-4 6h12M-4 12h7"/></g>
+<text font-family="Trebuchet MS, Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#2c455c"><tspan x="68" y="54">Download the ZIP, open main.tex or</tspan><tspan x="68" y="85">main-zh.tex locally or in Overleaf,</tspan><tspan x="68" y="116">and compile twice with XeLaTeX.</tspan><tspan x="68" y="147">Replace the sample details, links,</tspan><tspan x="68" y="178">portrait, and logo.</tspan><tspan x="68" y="225">Images are in assets/: portrait.png,</tspan><tspan x="68" y="256">university-logo.png, and</tspan><tspan x="68" y="287">mountains.png. Recompile after</tspan><tspan x="68" y="318">editing.</tspan></text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="152" viewBox="0 0 440 152" role="img" aria-labelledby="title">
+<title id="title">Code and docs: MIT. Third-party character and logo artwork are excluded; see asset sources.</title>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="0.8" y2="1">
+    <stop stop-color="#f2f8ff"/><stop offset="1" stop-color="#eaf3fc"/>
+  </linearGradient>
+</defs>
+<path d="M78 16 H414 Q432 16 432 34 V122 Q432 140 414 140 H28 Q10 140 10 122 V78 Q10 64 24 61 C48 56 60 41 60 29 Q60 16 78 16Z" transform="translate(0 3)" fill="#aac5dd" opacity=".15"/>
+<path d="M78 16 H414 Q432 16 432 34 V122 Q432 140 414 140 H28 Q10 140 10 122 V78 Q10 64 24 61 C48 56 60 41 60 29 Q60 16 78 16Z" fill="url(#paper)" stroke="#d9e8f6" stroke-width="1"/>
+<path d="M60 21C60 43 47 56 24 61Q10 64 10 78" fill="none" stroke="#6b9cc6" stroke-width="2.8" stroke-linecap="round"/>
+<g transform="translate(27 29)" fill="none" stroke="#487fb3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-2-7l4-4a7 7 0 0 1 10 10L7 4M2 7l-4 4A7 7 0 0 1-12 1l5-5M-5 5 5-5"/></g>
+<text font-family="Trebuchet MS, Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#2c455c"><tspan x="68" y="54">Code and docs: MIT. Third-party</tspan><tspan x="68" y="85">character and logo artwork are</tspan><tspan x="68" y="116">excluded; see asset sources.</tspan></text>
+</svg>

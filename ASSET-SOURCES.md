@@ -8,3 +8,9 @@
 - assets/mountains.png: generated blue-gray mountain and mist background, extracted from the approved visual concept. Contains no text, identity or logo.
 
 Third-party character and logo assets are not covered by any future code/template license. Redistribution rights have not been verified.
+
+## README English cards
+
+`docs/english-cards/*.svg` are original text and layout graphics created for this repository, covered by the MIT license. They contain no third-party character or logo artwork. A copyable English version is available in `docs/README.en.md`.
+
+Visual reference: the article asides in [Josh W. Comeau's Interactive Guide to CSS Grid](https://www.joshwcomeau.com/css/interactive-guide-to-grid/). The card geometry and icons were drawn for this repository. To update the cards, edit `docs/english-cards/content.json` and run `python3 docs/english-cards/render.py`.
