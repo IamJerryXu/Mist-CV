@@ -2,7 +2,7 @@
 
 [英文 PDF](main.pdf) · [中文 PDF](main-zh.pdf) · [下载模板](https://github.com/IamJerryXu/Mist-CV/archive/refs/heads/main.zip)
 
-<img src="assets/portrait.png" height="42" alt="奶龙"> 我是奶龙，这是主人给我准备的中英文简历哈哈 🤪
+<img src="assets/portrait.png" height="42" alt="奶龙"> 我是奶龙，这是主人给我准备的中英文简历。🤪
 
 我来自奶龙大学。这里的内容都是示例，大家可以把文字、头像和学校 Logo 换成自己的。
 
