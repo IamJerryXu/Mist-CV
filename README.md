@@ -1,8 +1,10 @@
 # Mist CV
 
-A bilingual academic CV template with misty mountains, serif typography, and a playful mascot. Available in English and Chinese; all text remains editable.
+我是奶龙，来自奶龙大学。这是主人帮我写的简历——他负责排版，我负责在右上角吐舌头。
 
-蓝灰远山、薄雾与奶龙元素的中英双语学术简历模板。所有履历均为占位内容，可直接替换。
+目前履历还没填，气质先到位了。中英文版本都准备好了，文字、头像和背景都能换；把占位内容改成你的经历，就可以带着自己的简历出发。记得把我也换掉，不然面试官可能以为来的是我。
+
+I'm Nailong from Milk Dragon University. My human made me a CV; I contributed the face in the top-right corner. Both English and Chinese versions are editable. Replace the sample details with your own—and preferably the portrait, unless you'd like me to attend your interview.
 
 ## Preview / 预览
 
@@ -11,6 +13,16 @@ A bilingual academic CV template with misty mountains, serif typography, and a p
 | [![English CV](previews/en.png)](main.pdf) | [![中文简历](previews/zh.png)](main-zh.pdf) |
 
 **PDF:** [English](main.pdf) · [中文](main-zh.pdf)
+
+## 为什么是雪山？ / Why snowy mountains?
+
+上面的背景是薄雾里的雪山，因为主人的名字里有个“雪” ❄️。属于是把自己的名字偷偷放进了风景里。
+
+大家可以把 `assets/mountains.png` 换成自己喜欢的背景：海边、云层、城市，或者一处对你有意义的地方。建议搭配简历的**浅蓝色调**，让背景淡一些、向下自然过渡到白色，文字会更好读。当然，也不一定非得是山，我又没有登山证。
+
+如果你想到更好看的背景、配色或排版，欢迎在 [Issues](https://github.com/IamJerryXu/Mist-CV/issues) 里分享，也可以提交 PR。大家一起想想，让奶龙大学的简历再好看一点。
+
+The snowy mountains are a nod to the character “雪” (snow) in my human's name. Feel free to use a landscape that means something to you. Soft colors that work with the CV's light blue palette, fading into white, help keep the text readable. Background ideas, color experiments, and layout improvements are welcome through Issues or PRs.
 
 ## Quick start / 快速使用
 
