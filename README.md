@@ -6,7 +6,7 @@
 
 我来自奶龙大学。这里的内容都是示例，大家可以把文字、头像和学校 Logo 换成自己的。
 
-I'm Nailong. My human made me a CV in Chinese and English. The details are placeholders—replace them with your own.
+I'm Nailong. My owner made me a CV in English and Chinese. I just posed for the photo. Replace the sample details with your own.
 
 ## 预览 / Preview
 
@@ -29,7 +29,7 @@ I'm Nailong. My human made me a CV in Chinese and English. The details are place
 
 有好看的背景或其他排版想法，欢迎在 [Issues](https://github.com/IamJerryXu/Mist-CV/issues) 里聊聊，也可以直接提 PR，大家一起改。
 
-The snowy mountains are there because my human's name includes “雪” (snow). You can use a different background; pale blues and a fade to white work well with the layout. Feel free to share ideas in Issues or send a PR.
+The snowy mountains are there because my owner's name includes “雪” (snow). You can use a different background; pale blues and a fade to white work well with the layout. Feel free to share ideas in Issues or send a PR.
 
 ---
 
