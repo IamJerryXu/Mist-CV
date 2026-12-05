@@ -2,13 +2,13 @@
 
 [英文 PDF](main.pdf) · [中文 PDF](main-zh.pdf) · [下载模板](https://github.com/IamJerryXu/Mist-CV/archive/refs/heads/main.zip)
 
-<img src="assets/portrait.png" height="42" alt="吐舌头的奶龙"> 我是奶龙，来自奶龙大学。这是主人帮我写的简历——他负责排版，我负责在右上角吐舌头。🤪
+<img src="assets/portrait.png" height="42" alt="奶龙"> 我是奶龙，这是主人给我准备的中英文简历哈哈 🤪
 
-目前履历还没填，气质先到位了。中英文版本都准备好了，文字、头像和背景都能换；把占位内容改成你的经历，就可以带着自己的简历出发。记得把我也换掉，不然面试官可能以为来的是我。
+我来自奶龙大学。这里的内容都是示例，大家可以把文字、头像和学校 Logo 换成自己的。
 
-I'm Nailong from Milk Dragon University. My human made me a CV; I contributed the face in the top-right corner. Both English and Chinese versions are editable. Replace the sample details with your own—and preferably the portrait, unless you'd like me to attend your interview.
+I'm Nailong. My human made me a CV in Chinese and English. The details are placeholders—replace them with your own.
 
-## 证件照已就位 / Preview
+## 预览 / Preview
 
 <table width="100%">
   <tr>
@@ -21,21 +21,19 @@ I'm Nailong from Milk Dragon University. My human made me a CV; I contributed th
   </tr>
 </table>
 
-<sub>点击预览打开 PDF。照片里的我已经准备好了，剩下的交给你的履历。</sub>
+点击图片可以查看 PDF。
 
 ## 为什么是雪山？ / Why snowy mountains?
 
-上面的背景是薄雾里的雪山，因为主人的名字里有个“雪” ❄️。属于是把自己的名字偷偷放进了风景里。
+背景选了雪山，因为主人的名字里有个“雪” ❄️。大家也可以换成自己喜欢的背景，和简历的浅蓝色调搭一点就好。背景别太深，下面渐渐淡到白色，正文会清楚些。
 
-大家可以把 `assets/mountains.png` 换成自己喜欢的背景：海边 🌊、云层 ☁️、城市，或者一处对你有意义的地方。建议搭配简历的**浅蓝色调**，让背景淡一些、向下自然过渡到白色，文字会更好读。当然，也不一定非得是山，我又没有登山证。
+有好看的背景或其他排版想法，欢迎在 [Issues](https://github.com/IamJerryXu/Mist-CV/issues) 里聊聊，也可以直接提 PR，大家一起改。
 
-如果你想到更好看的背景、配色或排版，欢迎在 [Issues](https://github.com/IamJerryXu/Mist-CV/issues) 里分享，也可以提交 PR。大家一起想想，让奶龙大学的简历再好看一点。💡
-
-The snowy mountains are a nod to the character “雪” (snow) in my human's name. Feel free to use a landscape that means something to you. Soft colors that work with the CV's light blue palette, fading into white, help keep the text readable. Background ideas, color experiments, and layout improvements are welcome through Issues or PRs.
+The snowy mountains are there because my human's name includes “雪” (snow). You can use a different background; pale blues and a fade to white work well with the layout. Feel free to share ideas in Issues or send a PR.
 
 ---
 
-## 把简历带走 / Quick start
+## 使用 / Quick start
 
 1. Download this repository using **Code → Download ZIP**, then extract it.
 2. Open `main.tex` (English) or `main-zh.tex` (Chinese). Use **XeLaTeX**.
@@ -66,7 +64,7 @@ Compile twice to place the sidebar icons correctly. TeX Gyre Pagella, Fandol, xe
 
 编译两次以正确定位侧栏图标。中文使用 Fandol 宋体，英文与数字使用 TeX Gyre Pagella。
 
-## 行李里有什么 / Files
+## 文件 / Files
 
 | File | Purpose |
 | --- | --- |
