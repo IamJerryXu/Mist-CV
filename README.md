@@ -35,9 +35,12 @@ Download the ZIP, open `main.tex` or `main-zh.tex` locally or in Overleaf, and c
 
 Images are in `assets/`: `portrait.png`, `university-logo.png`, and `mountains.png`. Recompile after editing.
 
-换头像的时候，记得叫你的 GPT 或 Gemini 帮忙抠个图，存成透明背景的 PNG，再替换 `assets/portrait.png`。我都抠好了，你也别带着一整面墙来 🤪
-
-Ask GPT or Gemini to remove your photo's background and save it as a transparent PNG, then replace `assets/portrait.png`. I left my background at home. You can too.
+> [!NOTE]
+> **换头像前，先抠图 / Remove the background first**
+>
+> 记得叫你的 GPT 或 Gemini 帮忙抠个图，存成 **透明背景 PNG**，再替换 `assets/portrait.png`。我都抠好了，你也别带着一整面墙来 🤪
+>
+> Ask GPT or Gemini to remove your photo's background and save it as a **transparent PNG**, then replace `assets/portrait.png`. I left my background at home. You can too.
 
 ## 许可 / License
 
