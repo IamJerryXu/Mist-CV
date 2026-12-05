@@ -35,6 +35,10 @@ Download the ZIP, open `main.tex` or `main-zh.tex` locally or in Overleaf, and c
 
 Images are in `assets/`: `portrait.png`, `university-logo.png`, and `mountains.png`. Recompile after editing.
 
+换头像的时候，记得叫你的 GPT 或 Gemini 帮忙抠个图，存成透明背景的 PNG，再替换 `assets/portrait.png`。我都抠好了，你也别带着一整面墙来 🤪
+
+Ask GPT or Gemini to remove your photo's background and save it as a transparent PNG, then replace `assets/portrait.png`. I left my background at home. You can too.
+
 ## 许可 / License
 
 代码与说明采用 [MIT](LICENSE) 许可；奶龙和学校 Logo 等第三方素材不在授权范围内，详见[素材来源](ASSET-SOURCES.md)。
