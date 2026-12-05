@@ -1,0 +1,224 @@
+% !TeX program = xelatex
+% Mist CV: editable, anonymized academic resume example.
+\documentclass[10pt,a4paper]{article}
+
+% ---------- Page ----------
+\usepackage[left=1.4cm,right=1.4cm,top=0.30cm,bottom=0.75cm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\baselinestretch}{1.035}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% ---------- Type ----------
+\usepackage{fontspec}
+\setmainfont{texgyrepagella-regular.otf}[
+  BoldFont=texgyrepagella-bold.otf,
+  ItalicFont=texgyrepagella-italic.otf,
+  BoldItalicFont=texgyrepagella-bolditalic.otf
+]
+\setsansfont{texgyrepagella-regular.otf}[
+  BoldFont=texgyrepagella-bold.otf,
+  ItalicFont=texgyrepagella-italic.otf,
+  BoldItalicFont=texgyrepagella-bolditalic.otf
+]
+\newfontfamily\displaylight{texgyrepagella-regular.otf}
+\newfontfamily\displaysemi{texgyrepagella-bold.otf}
+\newfontfamily\displaybold{texgyrepagella-bold.otf}
+\newcommand{\equalcontrib}{\raisebox{0.55ex}{\fontsize{5.5}{6}\selectfont *}}
+\newcommand{\corresponding}{\raisebox{0.55ex}{\fontsize{5.5}{6}\selectfont\textdagger}}
+
+% ---------- Packages ----------
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{fadings}
+\tikzfading[name=coverbase,bottom color=transparent!0,top color=transparent!100]
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{fontawesome5}
+\setlength{\footskip}{12pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\definecolor{ink}{HTML}{17313B}
+\definecolor{accent}{HTML}{287F98}
+\definecolor{ice}{HTML}{8BC8DB}
+\definecolor{mist}{HTML}{DCEBF0}
+\definecolor{muted}{HTML}{596C73}
+\definecolor{paper}{HTML}{F7FBFC}
+\definecolor{sidebar}{HTML}{EDF3F5}
+\definecolor{sidebartop}{HTML}{71A7B7}
+
+% Continuous margin rail, drawn natively (no personal assets required).
+\AddToHook{shipout/background}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[sidebar] (current page.north west) rectangle ([xshift=7mm]current page.south west);
+    % Small vector strips avoid deferred PDF shading resources in shipout hooks.
+    \begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+      \foreach \i in {0,...,99}{%
+        \pgfmathtruncatemacro{\railshade}{100-\i}%
+        \fill[sidebartop!\railshade!sidebar] (0,\i) rectangle (7,{\i+1.01});
+      }
+    \end{scope}
+  \end{tikzpicture}%
+}
+
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Your Name - Academic CV},pdfauthor={Your Name},pdfsubject={Generic academic CV template}}
+
+\pagestyle{empty}
+
+\setlist[itemize]{leftmargin=1.15em,itemsep=0.05em,topsep=0.1em,parsep=0pt,label={\color{accent}\raisebox{0.12em}{\scriptsize\textbullet}}}
+
+% ---------- Content components ----------
+\newcommand{\HeadingIcon}[1]{{\color{accent}\fontsize{11}{13}\selectfont\makebox[1.70em][l]{#1}}}
+\newcounter{marginmarker}
+\newcommand{\MarginMarker}[1]{%
+  \stepcounter{marginmarker}%
+  \tikz[remember picture,overlay,baseline]{%
+    \coordinate (heading-\themarginmarker) at (0,0);
+    \begin{scope}[shift={(current page.west |- heading-\themarginmarker)},yshift=1.6mm,x=1mm,y=1mm]
+      \fill[accent!85!white] (0,-3.5) -- (16.5,-3.5) -- (18.5,0) -- (16.5,3.5) -- (0,3.5) -- cycle;
+      \node[inner sep=0,text=white,font=\fontsize{10.5}{11}\selectfont] at (13.5,0) {#1};
+    \end{scope}
+  }%
+}
+\newcommand{\SectionHeader}[2]{%
+  \vspace{0.68em}%
+  {\fontsize{15.5}{18}\selectfont\displaysemi\color{ink} \MarginMarker{#1}\HeadingIcon{}#2\par}%
+  \vspace{0.12em}%
+  {\color{ice}\rule{2.25cm}{0.75pt}\par}%
+  \vspace{0.50em}%
+}
+
+\newcommand{\CompactHeader}[3][0]{%
+  {\fontsize{13.4}{17}\selectfont\displaysemi\color{ink} \ifnum#1=1\MarginMarker{#2}\HeadingIcon{}\else\HeadingIcon{#2}\fi#3\par}%
+  \vspace{0.18em}{\color{ice}\rule{2.25cm}{0.75pt}\par}\vspace{0.32em}%
+}
+\newcommand{\Award}[2]{%
+  {\fontsize{10.1}{13.4}\selectfont #1\par}%
+  {\fontsize{9.5}{12.5}\selectfont\color{muted} #2\par}\vspace{0.55em}%
+}
+\newcommand{\ResearchEntrySpacing}{0.90em}
+\newcommand{\ResearchTitleSize}{12.2}
+\newcommand{\ResearchEntry}[5]{%
+  \begin{minipage}{\linewidth}
+  {\raggedright\fontsize{\ResearchTitleSize}{14.5}\selectfont\displaysemi\color{ink} #1\par}
+  \vspace{0.20em}
+  {\raggedright\fontsize{10.6}{13.2}\selectfont #2\par}
+  \vspace{0.10em}
+  {\raggedright\fontsize{10.2}{13.5}\selectfont\color{muted} #3\par}
+  \vspace{0.38em}
+  {\raggedright\fontsize{11.4}{15.5}\selectfont #4\par}
+  \if\relax\detokenize{#5}\relax\else
+  \vspace{0.22em}
+  {\raggedright\fontsize{10.5}{14.2}\selectfont\color{ink} Contribution:\enspace#5\par}
+  \fi
+  \end{minipage}\par
+  \vspace{\ResearchEntrySpacing}%
+}
+
+\newcommand{\ProjectResults}[1]{\par\vspace{0.08em}{\color{accent}#1\par}}
+
+\newcommand{\PublicationEntry}[4]{%
+  \begin{tabularx}{\linewidth}{@{}Y>{\raggedleft\arraybackslash}p{1.2cm}@{}}
+    {\fontsize{12}{13.9}\selectfont\displaysemi\color{ink} #1} &
+    {\fontsize{9.7}{11.3}\selectfont\color{accent} #4}
+  \end{tabularx}
+  \vspace{0.08em}
+  {\fontsize{10.6}{12.7}\selectfont #2\par}
+  \vspace{0.06em}
+  {\fontsize{10.2}{12.1}\selectfont\itshape\color{muted} #3\par}
+  \vspace{0.30em}%
+}
+
+
+% ---------- Replace these fields ----------
+\newcommand{\CVName}{Your Name}
+\newcommand{\CVRole}{Graduate researcher at Milk Dragon University}
+\newcommand{\CVTopics}{Research area 01 \enspace\textbullet\enspace Research area 02 \enspace\textbullet\enspace Research area 03}
+\newcommand{\CVEmail}{name@example.com}
+\newcommand{\CVWebsite}{example.com}
+\newcommand{\CVProfile}{Introduce your research interests, current work, and future goals here. Highlight the questions you care about and the experience you bring. Briefly describe your methods, selected projects, and the skills you have developed through research and collaboration. Add a sentence about the directions you hope to explore next, then tailor this summary to the position or program you are applying for.}
+
+\begin{document}
+
+% ===================== Cover masthead =====================
+\begin{tikzpicture}[remember picture,x=1cm,y=1cm]
+  \path[use as bounding box] (0,0) rectangle (18.2,4.85);
+  \begin{scope}[overlay]
+    \clip ([xshift=7mm]current page.north west) rectangle (19.6,-2.7);
+    \node[anchor=north west,inner sep=0] at ([xshift=7mm]current page.north west)
+      {\includegraphics[width=20.3cm,height=7.6cm]{assets/mountains.png}};
+  \end{scope}
+  \node[anchor=south,inner sep=0] at (16.2,0.04)
+    {\includegraphics[height=4.55cm]{assets/portrait.png}};
+  \begin{scope}[blend mode=multiply]
+    \node[anchor=west,inner sep=0] at (0.30,4.275)
+      {\includegraphics[width=4.25cm]{assets/university-logo.png}};
+  \end{scope}
+  \begin{scope}[yshift=-0.35cm]
+    \node[anchor=base west,text=ink,font=\fontsize{26}{30}\selectfont\displaylight] at (0.30,3.16) {\CVName};
+    \node[anchor=base west,text=ink,font=\fontsize{10.7}{14}\selectfont] at (0.30,2.43) {\CVRole};
+    \node[anchor=base west,text=accent,font=\fontsize{10}{14}\selectfont] at (0.30,1.83) {\CVTopics};
+    \node[anchor=base west,text=ink,font=\fontsize{9.35}{11}\selectfont] at (0.30,1.12)
+      {\href{mailto:\CVEmail}{\CVEmail}\enspace\textbullet\enspace\href{https://example.com}{\CVWebsite}};
+    \node[anchor=base west,text=ink,font=\fontsize{9.1}{10.8}\selectfont] at (0.30,0.57)
+      {\href{https://github.com}{GitHub}\enspace\textbullet\enspace\href{https://scholar.google.com}{Google Scholar}\enspace\textbullet\enspace\href{https://www.linkedin.com}{LinkedIn}};
+  \end{scope}
+\end{tikzpicture}
+
+% Full-width, justified profile. No portrait column continues into this block.
+\vspace{0.20cm}
+{\fontsize{11.2}{14.8}\selectfont\CVProfile\par}
+
+\SectionHeader{\faGraduationCap}{Education}
+{\fontsize{11.6}{15}\selectfont\displaysemi\color{ink} Milk Dragon University}
+\hfill{\fontsize{9.1}{11}\selectfont\color{accent} YYYY -- YYYY}\par
+\vspace{0.22em}
+{\fontsize{10.6}{14.5}\selectfont Degree in Your Discipline}
+\hfill{\fontsize{10}{14}\selectfont\color{accent} GPA: X.XX / X.XX}\par
+{\fontsize{10.2}{13.5}\selectfont\color{muted} Selected coursework: Course One, Course Two, Course Three.\par}
+
+\SectionHeader{\faFlask}{Research Experience \& Publications}
+\renewcommand{\ResearchEntrySpacing}{0.65em}
+\ResearchEntry{Project One: A Clear, Descriptive Research Title}
+{\textbf{Your Name}, Collaborator One, and Collaborator Two}
+{Publication venue or project status, YYYY \enspace\textbullet\enspace \href{https://example.com/paper}{Paper} \enspace\textbullet\enspace \href{https://example.com/code}{Code}}
+{Describe the research question, your approach, and why the problem matters. Include a concrete finding or validated result, with enough context for a reader outside your immediate field.}
+{Summarize your own role in the design, implementation, experiments, or writing.}
+
+\ResearchEntry{Project Two: Another Selected Research Contribution}
+{Collaborator One, \textbf{Your Name}, and Collaborator Two}
+{Publication venue or project status, YYYY \enspace\textbullet\enspace \href{https://example.com/project}{Project page}}
+{Explain the central idea and the evidence supporting it. Replace this paragraph with a concise account of the methods, evaluation, and main outcome of the project.}
+{State the parts you led and the work you completed with collaborators.}
+
+\SectionHeader{\faBriefcase}{Professional Experience}
+{\fontsize{11.6}{15}\selectfont\displaysemi\color{ink} Research Intern \enspace\textnormal{\textcolor{muted}{| Your Organization}}}
+\hfill{\fontsize{9.1}{11}\selectfont\color{accent} MM YYYY -- PRESENT}\par
+\vspace{0.25em}
+{\fontsize{10.7}{14.8}\selectfont Describe your research responsibilities and a selected contribution. Mention the methods or tools you used and a verifiable outcome relevant to your next role.\par}
+
+\vspace{0.6em}
+\noindent\begin{minipage}[t]{10.7cm}
+  \vspace{0pt}
+  \CompactHeader[1]{\faTools}{Skills \& Interests}
+  {\fontsize{10.5}{14}\selectfont
+  \textbf{Methods:} Research method, analysis technique, evaluation.\par
+  \vspace{0.12em}
+  \textbf{Tools:} Programming language, framework, writing tools.\par
+  \vspace{0.12em}
+  \textbf{Beyond research:} Interest one, interest two.\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{6.8cm}
+  \vspace{0pt}
+  \CompactHeader{\faTrophy}{Selected Honors}
+  \Award{Scholarship or Academic Award}{Awarding institution \enspace\textbullet\enspace YYYY}
+  \Award{Competition or Research Award}{Award level \enspace\textbullet\enspace YYYY}
+\end{minipage}
+
+\end{document}
