@@ -6,7 +6,7 @@
 
 我来自奶龙大学。这里的内容都是示例，大家可以把文字、头像和学校 Logo 换成自己的。
 
-I'm Nailong. My owner made me a CV in English and Chinese. I just posed for the photo. Replace the sample details with your own.
+I'm Nailong. My owner put together my CV in English and Chinese. All I had to do was look employable. Replace the sample details with your own.
 
 ## 预览 / Preview
 
