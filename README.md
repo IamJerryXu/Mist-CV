@@ -2,7 +2,7 @@
 
 [English PDF](main.pdf) · [中文 PDF](main-zh.pdf) · [下载模板 / Download](https://github.com/IamJerryXu/Mist-CV/archive/refs/heads/main.zip)
 
-<img src="assets/portrait.png" height="42" alt="奶龙"> 我是奶龙，来自奶龙大学。这是主人给我准备的中英文简历。🤪
+<img src="assets/portrait.png" height="42" alt="奶龙"> 我是奶龙，来自奶龙大学。这是主人给我准备的中英文简历 🤪
 
 I'm Nailong. My owner put together my CV in English and Chinese. All I had to do was look employable.
 
@@ -19,7 +19,9 @@ I'm Nailong. My owner put together my CV in English and Chinese. All I had to do
 
 ## 背景 / Background
 
-雪山是因为主人的名字里有个“雪” ❄️。大家可以换成喜欢的背景，建议搭配浅蓝色调，向下渐渐淡到白色。有别的想法，欢迎来 [Issues](https://github.com/IamJerryXu/Mist-CV/issues) 聊聊，或者提 PR 一起改。
+雪山是因为主人的名字里有个“雪” ❄️
+
+大家可以换成喜欢的背景，建议搭配浅蓝色调，向下渐渐淡到白色。有别的想法，欢迎来 [Issues](https://github.com/IamJerryXu/Mist-CV/issues) 聊聊，或者提 PR 一起改。
 
 The mountains are a nod to “雪” (snow) in my owner's name. Use any background you like; pale blues fading to white work well. Ideas and PRs are welcome.
 
